@@ -39,7 +39,7 @@ For each of A, B and C, one option has to be adopted:
 | B | Error | Each order gets its own number: INV-1-1, INV-2-2, INV-3-3, INV-1-4 | All orders get number 1: INV-1-1, INV-2-1, INV-3-1, INV-1-1 | ? |
 | C | Error | Each order gets its own batch: 1, 2, 3, 4 | One batch for all orders: 1, 1, 1, 1 | ? |
 
-Whichever option is adopted, the documentation of the [sequence value expression](https://h2database.com/html/grammar.html#sequence_value_expression) has to state the behaviour for that case precisely: where `NEXT VALUE FOR` is rejected, and where it is accepted, how many values a statement draws.
+Whichever option is adopted, the documentation of the [sequence value expression](https://h2database.com/html/grammar.html#sequence_value_expression) has to state the behaviour for that case precisely: where `NEXT VALUE FOR` is rejected, and where it is accepted, how many values a statement draws. Comments and votes: https://github.com/h2database/h2database/issues/4569
 
 ## What the SQL standard and the H2 documentation say
 
